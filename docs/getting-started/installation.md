@@ -18,8 +18,8 @@ configuration requires LLVM **23.1.x**.
 Clone the compiler repository:
 
 ```bash
-git clone https://github.com/chuchu-lang/chuchu-core.git
-cd chuchu-core
+git clone https://github.com/chuchu-lang/core.git
+cd core
 ```
 
 Run the following setup for your host from that directory. LLVM provisioning

@@ -1,6 +1,6 @@
 # Chuchu documentation
 
-Docusaurus 3 + TypeScript documentation for the [Chuchu language](https://github.com/chuchu-lang/chuchu-core). Includes a custom responsive homepage, 21 documentation pages, Chuchu syntax highlighting, and local full-text search.
+Docusaurus 3 + TypeScript documentation for the [Chuchu language](https://github.com/chuchu-lang/core). Includes a custom responsive homepage, 21 documentation pages, Chuchu syntax highlighting, and local full-text search.
 
 ## Development
 
@@ -43,7 +43,7 @@ These defaults configure navigation, asset paths, canonical links, social metada
 
 ### Vercel
 
-Import the `chuchu-lang-docs` repository and use:
+Import the `docs` repository and use:
 
 - Framework preset: Docusaurus
 - Build command: `npm run build`

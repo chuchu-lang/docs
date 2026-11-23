@@ -76,4 +76,4 @@ keywords, and keywords later in a comment receive ordinary comment styling.
 Annotations affect highlighting only: the compiler ignores every comment.
 Other editors choose their own colors unless configured with this grammar.
 
-See the complete [comments example](https://github.com/chuchu-lang/chuchu-core/blob/main/examples/comments.chuchu).
+See the complete [comments example](https://github.com/chuchu-lang/core/blob/main/examples/comments.chuchu).

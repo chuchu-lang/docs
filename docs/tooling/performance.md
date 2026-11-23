@@ -7,7 +7,7 @@ The compiler repository includes eight numerical workloads, reference implementa
 
 ## Run the suite
 
-From `chuchu-core`, with the [LLVM setup](../getting-started/installation.md) configured:
+From `core`, with the [LLVM setup](../getting-started/installation.md) configured:
 
 ```bash
 cargo build --release
@@ -37,7 +37,7 @@ Workloads cover integer and float loops, function calls, recursion, nested loops
 - Python uses its own integer/list semantics and includes interpreter overhead.
 - macOS peak RSS is a separate single process-level measurement.
 
-Saved JSON and Markdown reports are historical measurements on a particular host, not guarantees for your machine. Compare the [saved result files](https://github.com/chuchu-lang/chuchu-core/tree/main/benchmarks/results), timestamps, hashes, and raw data before quoting numbers. These numerical workloads do not measure string copying or concatenation.
+Saved JSON and Markdown reports are historical measurements on a particular host, not guarantees for your machine. Compare the [saved result files](https://github.com/chuchu-lang/core/tree/main/benchmarks/results), timestamps, hashes, and raw data before quoting numbers. These numerical workloads do not measure string copying or concatenation.
 
 ## Compare runs
 

@@ -3,7 +3,7 @@ title: "VS Code extension"
 description: "Install Chuchu language support in VS Code, connect a locally built Cheeku compiler, and use completions, navigation, diagnostics, and build commands."
 ---
 
-The [Chuchu Language extension](https://github.com/chuchu-lang/chuchu-vscode)
+The [Chuchu Language extension](https://github.com/chuchu-lang/vscode)
 adds editing and build support for `.chuchu` files in **VS Code 1.96 or newer**.
 Syntax highlighting, snippets, completions, hover help, navigation, and live
 lexical diagnostics work without an installed compiler. To compile programs,
@@ -15,8 +15,8 @@ You can build the installable extension directly from its repository. Use
 Node.js 22 or newer:
 
 ```bash
-git clone https://github.com/chuchu-lang/chuchu-vscode.git
-cd chuchu-vscode
+git clone https://github.com/chuchu-lang/vscode.git
+cd vscode
 npm ci
 npm run package
 ```
@@ -47,9 +47,9 @@ named `chuchu-org`, the layout is:
 
 ```text
 chuchu-org/
-├── chuchu-core/
+├── core/
 │   └── target/release/cheeku
-└── chuchu-vscode/
+└── vscode/
 ```
 
 Choose the path based on the folder you open in VS Code:
@@ -57,8 +57,8 @@ Choose the path based on the folder you open in VS Code:
 | Workspace folder | `chuchu.compilerPath` on macOS/Linux |
 |---|---|
 | `chuchu-org` | `./core/target/release/cheeku` |
-| `chuchu-vscode` | `../core/target/release/cheeku` |
-| `chuchu-core` | `./target/release/cheeku` |
+| `vscode` | `../core/target/release/cheeku` |
+| `core` | `./target/release/cheeku` |
 
 For example, when opening `chuchu-org`:
 
@@ -69,7 +69,7 @@ For example, when opening `chuchu-org`:
 ```
 
 On Windows, append `.exe`. Forward slashes work in this setting, or escape
-backslashes in an absolute path such as `C:\\projects\\chuchu-core\\target\\release\\cheeku.exe`.
+backslashes in an absolute path such as `C:\\projects\\core\\target\\release\\cheeku.exe`.
 For an unrelated project or a standalone file, use the absolute path to your
 built compiler. Paths containing directories are resolved from the file's
 workspace folder, or from the source directory when no workspace folder is
@@ -164,6 +164,6 @@ workspaces. Compiler tasks require a trusted workspace and a local filesystem.
 | Cannot find the executable | Look beside the source under `.chuchu/build/`; debug builds add `-debug`, and Windows adds `.exe`. |
 
 Report extension issues in
-[chuchu-vscode](https://github.com/chuchu-lang/chuchu-vscode/issues).
+[vscode](https://github.com/chuchu-lang/vscode/issues).
 Include your VS Code version, operating system, compiler path, a minimal source
 file, and the task output.

@@ -98,6 +98,6 @@ File-based compiler APIs resolve imports automatically. The named-source API
 requires entry text that matches its file on disk. Unnamed source-string APIs
 reject imports because they have no base directory; see [compiler APIs](../project/architecture.md#library-entry-points).
 
-The [repository example](https://github.com/chuchu-lang/chuchu-core/tree/main/examples/modules)
+The [repository example](https://github.com/chuchu-lang/core/tree/main/examples/modules)
 combines imported records, exported functions, and private helpers. Compile
 `examples/modules/main.chuchu`; it prints `5`, `3`, and `5`.

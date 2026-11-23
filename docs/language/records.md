@@ -38,7 +38,7 @@ reassign student.age as 25
 reassign student.address.city as "Karachi"
 ```
 
-The [runnable example](https://github.com/chuchu-lang/chuchu-core/blob/main/examples/records.chuchu) shows copies and function calls.
+The [runnable example](https://github.com/chuchu-lang/core/blob/main/examples/records.chuchu) shows copies and function calls.
 
 ## Declaring records
 

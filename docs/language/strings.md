@@ -109,4 +109,4 @@ quadratic time. Allocation or size failures terminate with a runtime diagnostic.
 
 Compile with `--debug` and use `frame variable name` in LLDB to inspect the text.
 See [native debugging](../tooling/debugging.md) and the compiler's
-[complete string example](https://github.com/chuchu-lang/chuchu-core/blob/main/examples/strings.chuchu).
+[complete string example](https://github.com/chuchu-lang/core/blob/main/examples/strings.chuchu).

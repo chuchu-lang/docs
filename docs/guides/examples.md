@@ -51,7 +51,7 @@ explicit. Here `is_ok` and `unwrap` handle the result from `parse_int`.
 
 For recoverable reads, EOF handling, retries, and custom errors, use
 `try_input()` as shown in the
-[temperature converter](https://github.com/chuchu-lang/chuchu-core/blob/main/examples/temperature.chuchu)
+[temperature converter](https://github.com/chuchu-lang/core/blob/main/examples/temperature.chuchu)
 and [input reference](../language/input-results.md#handle-input-failures-explicitly).
 
 ## Circle area
@@ -121,8 +121,8 @@ Output: `3`.
 
 ## More examples in the repository
 
-The [compiler examples directory](https://github.com/chuchu-lang/chuchu-core/tree/main/examples) contains strings, arithmetic, conditions, loops, functions, floats, arrays,
+The [compiler examples directory](https://github.com/chuchu-lang/core/tree/main/examples) contains strings, arithmetic, conditions, loops, functions, floats, arrays,
 [records](../language/records.md), [files](../language/files.md), a
-[multi-file module example](../language/modules.md), and a syntax smoke test. The [benchmark sources](https://github.com/chuchu-lang/chuchu-core/tree/main/benchmarks/chuchu) exercise longer numerical workloads.
+[multi-file module example](../language/modules.md), and a syntax smoke test. The [benchmark sources](https://github.com/chuchu-lang/core/tree/main/benchmarks/chuchu) exercise longer numerical workloads.
 
 For a complete list of supported constructs, see [language status](../project/status.md).

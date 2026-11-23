@@ -154,7 +154,7 @@ cargo build --locked --release
 ./temperature
 ```
 
-On Windows use `target\release\cheeku.exe` and `-o temperature.exe`. The [converter source](https://github.com/chuchu-lang/chuchu-core/blob/main/examples/temperature.chuchu)
+On Windows use `target\release\cheeku.exe` and `-o temperature.exe`. The [converter source](https://github.com/chuchu-lang/core/blob/main/examples/temperature.chuchu)
 retries invalid numbers, rejects temperatures below absolute zero with application
 error 8, and exits on `quit` or EOF.
 

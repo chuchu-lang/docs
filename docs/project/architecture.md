@@ -90,6 +90,6 @@ to restore previous symbols if replacing the executable fails.
 - `generate_program`: LLVM generation from a semantically validated AST.
 - Native emission APIs: lower-level, caller-managed artifact paths.
 
-Refer to the [Rust source](https://github.com/chuchu-lang/chuchu-core/tree/main/src) for exact signatures. Anonymous source-string compilation cannot provide a debugger-visible source file and rejects full debug builds. Anonymous source-string APIs also reject relative imports because they have no
+Refer to the [Rust source](https://github.com/chuchu-lang/core/tree/main/src) for exact signatures. Anonymous source-string compilation cannot provide a debugger-visible source file and rejects full debug builds. Anonymous source-string APIs also reject relative imports because they have no
 base directory; use a file-based or named-source API instead. The Rust API
 evolves alongside the language.

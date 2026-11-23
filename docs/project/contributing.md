@@ -5,13 +5,13 @@ description: "Contribute to the Chuchu compiler, VS Code extension, or documenta
 
 Chuchu is open source. Contributions can improve language behavior, diagnostics, examples, or documentation.
 
-- [Compiler repository](https://github.com/chuchu-lang/chuchu-core)
-- [VS Code extension repository](https://github.com/chuchu-lang/chuchu-vscode)
-- [Documentation repository](https://github.com/chuchu-lang/chuchu-lang-docs)
+- [Compiler repository](https://github.com/chuchu-lang/core)
+- [VS Code extension repository](https://github.com/chuchu-lang/vscode)
+- [Documentation repository](https://github.com/chuchu-lang/docs)
 
 ## Work on the compiler
 
-Follow the [installation guide](../getting-started/installation.md), then run from `chuchu-core`:
+Follow the [installation guide](../getting-started/installation.md), then run from `core`:
 
 ```bash
 cargo fmt --all -- --check
@@ -52,8 +52,8 @@ Performance experiments belong in separate benchmark runs, outside ordinary corr
 Use Node.js 22 or newer:
 
 ```bash
-git clone https://github.com/chuchu-lang/chuchu-vscode.git
-cd chuchu-vscode
+git clone https://github.com/chuchu-lang/vscode.git
+cd vscode
 npm ci
 npm test
 npm run test:integration
@@ -73,8 +73,8 @@ type checker.
 Use Node.js 22 or newer; the repository's `.nvmrc` selects Node 24.
 
 ```bash
-git clone https://github.com/chuchu-lang/chuchu-lang-docs.git
-cd chuchu-lang-docs
+git clone https://github.com/chuchu-lang/docs.git
+cd docs
 npm ci
 npm start
 ```

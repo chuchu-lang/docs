@@ -65,4 +65,4 @@ and [native debugging](../tooling/debugging.md).
 The site currently documents one development line. This update was checked
 against compiler `main` at `dd4c245` (modules and imports included). We will only need separate versioned docs when released language versions have differences worth maintaining. Docusaurus supports snapshots without requiring them from the start.
 
-When you encounter a mismatch, check your compiler checkout and open an issue in the [compiler repository](https://github.com/chuchu-lang/chuchu-core/issues) or [documentation repository](https://github.com/chuchu-lang/chuchu-lang-docs/issues).
+When you encounter a mismatch, check your compiler checkout and open an issue in the [compiler repository](https://github.com/chuchu-lang/core/issues) or [documentation repository](https://github.com/chuchu-lang/docs/issues).

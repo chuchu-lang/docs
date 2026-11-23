@@ -111,6 +111,6 @@ to append, and handle read failures before replacing existing data.
 Writes are not atomic: a failure can leave a file truncated or partly written.
 There is no file locking or configured file size limit beyond available memory.
 
-The [runnable file example](https://github.com/chuchu-lang/chuchu-core/blob/main/examples/files.chuchu)
+The [runnable file example](https://github.com/chuchu-lang/core/blob/main/examples/files.chuchu)
 shows writing, reading, overwriting, and recovery from a missing file. It creates
 `chuchu-files-example.txt` in the directory where you run it.
