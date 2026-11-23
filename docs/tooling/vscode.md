@@ -38,8 +38,8 @@ after installation or an update, reload the window.
 Follow the [compiler installation guide](../getting-started/installation.md)
 to build Cheeku and configure its LLVM and native linker dependencies. The
 compiler does not need a published release. Its release executable is
-`chuchu-core/target/release/cheeku` on macOS/Linux or
-`chuchu-core/target/release/cheeku.exe` on Windows.
+`core/target/release/cheeku` on macOS/Linux or
+`core/target/release/cheeku.exe` on Windows.
 
 Open your project's folder in VS Code and set `chuchu.compilerPath` in
 `.vscode/settings.json`. For sibling repositories inside a parent folder
@@ -56,15 +56,15 @@ Choose the path based on the folder you open in VS Code:
 
 | Workspace folder | `chuchu.compilerPath` on macOS/Linux |
 |---|---|
-| `chuchu-org` | `./chuchu-core/target/release/cheeku` |
-| `chuchu-vscode` | `../chuchu-core/target/release/cheeku` |
+| `chuchu-org` | `./core/target/release/cheeku` |
+| `chuchu-vscode` | `../core/target/release/cheeku` |
 | `chuchu-core` | `./target/release/cheeku` |
 
 For example, when opening `chuchu-org`:
 
 ```json title=".vscode/settings.json"
 {
-  "chuchu.compilerPath": "./chuchu-core/target/release/cheeku"
+  "chuchu.compilerPath": "./core/target/release/cheeku"
 }
 ```
 
