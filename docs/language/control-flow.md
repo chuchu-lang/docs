@@ -1,6 +1,6 @@
 ---
 title: "Control flow"
-description: "Write Chuchu if/else branches and while loops with boolean conditions and lexical block scope."
+description: "Write Chuchu if/else if/else branches and while loops with boolean conditions and lexical block scope."
 ---
 
 ## Conditions
@@ -32,7 +32,26 @@ if score >= 80 {
 }
 ```
 
-This prints `1`. The `else` block is optional. Braces are required around each branch. Put a nested `if` inside an `else` block when you need another decision; `else if` shorthand is not supported.
+This prints `1`. The `else` block is optional. Braces are required around each branch.
+
+## Else if
+
+Chain `else if` to test more conditions in order. The first branch whose condition is `true` runs; the final `else` runs when none match and is optional.
+
+```chuchu
+assign score as 85
+if score >= 90 {
+    show 3
+} else if score >= 80 {
+    show 2
+} else if score >= 70 {
+    show 1
+} else {
+    show 0
+}
+```
+
+This prints `2`. Every condition must be a `bool`, and each branch needs braces. `else if` is shorthand for an `if` nested inside an `else` block, so the example above behaves exactly like:
 
 ```chuchu
 assign score as 85
@@ -42,7 +61,11 @@ if score >= 90 {
     if score >= 80 {
         show 2
     } else {
-        show 1
+        if score >= 70 {
+            show 1
+        } else {
+            show 0
+        }
     }
 }
 ```

@@ -11,7 +11,7 @@ These docs describe the **0.1 development codebase**. The package reports `0.1.0
 - Deferred declarations with `declare`, typed by the first assignment.
 - Signed integers, floats, booleans, immutable UTF-8 strings, and homogeneous fixed-size numeric arrays.
 - Arithmetic, comparisons, grouping, and unary negation.
-- `if` / `else`, `while`, lexical scope, and block shadowing.
+- `if` / `else if` / `else`, `while`, lexical scope, and block shadowing.
 - Top-level typed functions, forward calls, recursion, and mutual recursion.
 - [Records](../language/records.md) with nested fields, independent copies, field reassignment, and typed functions.
 - [File-based modules](../language/modules.md), relative imports, private declarations, and exported functions and records.

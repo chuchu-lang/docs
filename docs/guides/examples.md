@@ -65,6 +65,26 @@ show area
 
 Output: `78.53975`.
 
+## Letter grade
+
+```chuchu
+function grade(score: int) be string {
+    if score >= 90 {
+        return "A"
+    } else if score >= 80 {
+        return "B"
+    } else if score >= 70 {
+        return "C"
+    } else {
+        return "F"
+    }
+}
+show grade(84)
+```
+
+Output: `B`. The `else if` chain checks each condition in order; see
+[control flow](../language/control-flow.md#else-if).
+
 ## Factorial
 
 ```chuchu

@@ -53,7 +53,7 @@ The output is `120`. Large factorials can exceed the checked integer range.
 
 Every function returns a value. A return expression must match the declared type, allowing integer-to-float widening.
 
-The checker accepts a direct return or an `if` whose two branches both return, including returns later in the body. It does not prove that a loop always runs or that a condition is always true. Include a fallback return after a loop when needed:
+The checker accepts a direct return or an `if` whose two branches both return, including returns later in the body. For an `else if` chain, every branch must return and the chain must end with a final `else`. It does not prove that a loop always runs or that a condition is always true. Include a fallback return after a loop when needed:
 
 ```chuchu
 function first(n: int) be int {

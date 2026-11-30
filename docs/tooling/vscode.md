@@ -83,8 +83,8 @@ use `target/debug` in the path instead.
 ## Edit and navigate
 
 - **Highlighting and snippets:** keywords, types, strings, comments, functions,
-  arrays, and results; snippets for declarations, functions, loops, input,
-  and result handling.
+  arrays, and results; snippets for declarations, functions, conditionals
+  (`ifelse` and `elseif` for `else if` chains), loops, input, and result handling.
 - **Completions and hover:** keywords, current built-ins (`length` and file I/O
   included), and visible document symbols. After `.`, complete record fields
   or exported functions and records from an imported module.
